@@ -13,7 +13,7 @@
 
 - Vende materiais para artesanato e pintura.
 - O cliente pode selecionar uma referência no Instagram, pedir orçamento pelo WhatsApp ou visitar a loja.
-- O contato disse que hoje não tem site.
+- O contato disse que hoje não tem site. Às 09:18 BRT, acrescentou que consultas de preço devem ser feitas pelo WhatsApp. Às 09:19–09:21 enviou um álbum com cinco fotos atuais da loja.
 
 ## Fatos de fontes públicas
 
@@ -28,11 +28,11 @@ Organizar a descoberta por técnica e tipo de material, para que alguém chegue 
 
 ## Direção visual
 
-“Mesa de criação”: base cor de papel, azul tinta e acentos amarelo-cromo/coral inspirados na fachada antiga. Tipografia editorial amigável, fotografias reais do acervo público histórico da loja e navegação de catálogo direta. Mobile-first, sem entrada temática, vídeo ou 3D: não acrescentariam valor à tarefa principal de escolher materiais.
+“Mesa de criação”: base cor de papel, azul tinta e acentos amarelo-cromo/coral inspirados na fachada antiga. Tipografia editorial amigável, fotografias atuais enviadas pela equipe da loja e navegação de catálogo direta. Mobile-first, sem entrada temática, vídeo ou 3D: não acrescentariam valor à tarefa principal de escolher materiais.
 
 ## Limites e pendências
 
-- As fotos usadas foram publicadas no Wix antigo e podem não retratar o espaço ou mix atuais. A loja deve confirmar se continuam adequadas e autorizar seu uso definitivo.
+- A versão inicial usava fotos históricas do Wix; após o contato enviar cinco fotos atuais pelo WhatsApp, as telas e a prancha foram atualizadas com essas imagens. Confirmar com a loja quais imagens podem permanecer em versão definitiva.
 - Os nomes de técnicas/categorias vêm da resposta do contato; os itens individuais, estoque, tamanhos e preços não foram fornecidos.
 - Horário de funcionamento não confirmado nesta conversa; usar Maps/telefone para confirmar antes de visitar.
-- A conexão do Edge caiu durante a checagem, portanto não foi possível enviar proposta, site ou prancha no WhatsApp.
+- Proposta de apresentação preparada. A conexão do Edge está de volta; conferir o cabeçalho do chat antes de anexar a prancha inline e enviar.
